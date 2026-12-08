@@ -30,8 +30,9 @@ h1 {
 
 canvas {
   display: block;
-  width: 100%;
-  height: auto;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto !important;
   border-radius: 10px;
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
   cursor: crosshair;
@@ -81,9 +82,12 @@ button:hover {
   color: #1d1a10;
 }
 
-.toggle-row {
+#holder {
   text-align: center;
-  margin-bottom: 14px;
+}
+
+#holder button {
+  margin: 4px;
 }
 
 .about {
